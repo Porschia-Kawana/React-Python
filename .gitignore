@@ -18,6 +18,4 @@ coverage/
 *.log
 *.egg-info/
 *.svg
-eslint.config.js
-vite.config.js
 tsconfig.json
